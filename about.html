@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -61,7 +64,7 @@
           <tr><th>組織形態</th><td>任意団体</td></tr>
           <tr><th>設立年月日</th><td>2026年9月26日</td></tr>
           <tr><th>所在地</th><td>神奈川県横浜市</td></tr>
-          <tr><th>共同代表</th><td>入安 にろ／入矢 翔一</td></tr>
+          <tr><th>共同代表</th><td>{% if site.show_niro_profile %}入安 にろ／{% endif %}入矢 翔一</td></tr>
           <tr><th>連絡先</th><td>info@pbside.org</td></tr>
           <tr><th>活動地域</th><td>関東エリア</td></tr>
         </tbody>
@@ -75,11 +78,13 @@
     <span class="kicker">Members</span>
     <h2 class="sec">共同代表</h2>
     <div class="values" style="max-width:860px">
+      {% if site.show_niro_profile %}
       <div class="value">
         <span class="num">共同代表</span>
         <h3>入安 にろ</h3>
         <p>学生時代に東日本大震災を経験したことをきっかけに、被災地のこども支援NPOでボランティアとして活動。就職後はIT業界で働いたのち、ボランティアとして活動していたNPOに転職・復帰。困窮世帯の中高生へのオンライン面談事業や、自治体からの委託事業を担当。現在は中央省庁に出向中。修士（教育学）</p>
       </div>
+      {% endif %}
       <div class="value">
         <span class="num">共同代表</span>
         <h3>入矢 翔一</h3>
@@ -114,7 +119,7 @@
           <dt>名称</dt><dd>+B-side（プラス・ビーサイド）</dd>
           <dt>設立</dt><dd>2026年9月26日</dd>
           <dt>所在地</dt><dd>神奈川県横浜市</dd>
-          <dt>共同代表</dt><dd>入安 にろ／入矢 翔一</dd>
+          <dt>共同代表</dt><dd>{% if site.show_niro_profile %}入安 にろ／{% endif %}入矢 翔一</dd>
           <dt>連絡先</dt><dd>info@pbside.org</dd>
         </dl>
       </div>

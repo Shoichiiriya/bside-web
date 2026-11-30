@@ -1,0 +1,3 @@
+# Set to true to restore Niro's name and full profile in all site pages.
+# The original information stays in the page source while publication is paused.
+show_niro_profile: false
