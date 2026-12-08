@@ -239,3 +239,17 @@ footer.site .bottom { border-top: 1px solid var(--dark-border); padding-top: 22p
   .site-nav { margin-left: 0; width: 100%; gap: var(--space-4); }
   .panel { padding: 22px 20px; }
 }
+
+/* Official social links */
+.social-section { padding: 32px 0; }
+.social-links { display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap; }
+.social-link { display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; flex: 0 0 56px; background: #fff; border-radius: 12px; transition: transform .15s ease; }
+.social-link:hover { transform: translateY(-2px); }
+.social-link:focus-visible { outline: 3px solid var(--sky-500); outline-offset: 5px; }
+.social-link.social-x { background: #000; }
+.social-links .social-link img { display: block; margin: 0; opacity: 1; object-fit: contain; }
+.social-note img { width: 40px; height: auto; }
+.social-x img { width: 26px; height: 26px; }
+.social-facebook img { width: 30px; height: 30px; }
+.footer-social .social-links { justify-content: flex-start; }
+@media (prefers-reduced-motion: reduce) { .social-link { transition: none; } .social-link:hover { transform: none; } }
